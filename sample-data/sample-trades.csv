@@ -1,0 +1,6 @@
+trade_id,account_number,security_id,trade_type,quantity,price,trade_date,settlement_date,broker,counterparty
+TRD001,1234567890,AAPL123,BUY,100,150.50,2024-01-15,2024-01-17,Goldman Sachs,Morgan Stanley
+TRD002,9876543210,GOOGL456,SELL,50,2800.75,2024-01-15,2024-01-17,JP Morgan,Citibank
+TRD003,5555555555,MSFT789,BUY,200,380.25,2024-01-16,2024-01-18,Bank of America,Wells Fargo
+TRD004,1111111111,TSLA321,BUY,75,245.60,2024-01-16,2024-01-18,Morgan Stanley,Goldman Sachs
+TRD005,9999999999,AMZN654,SELL,30,3200.00,2024-01-17,2024-01-19,Citibank,JP Morgan

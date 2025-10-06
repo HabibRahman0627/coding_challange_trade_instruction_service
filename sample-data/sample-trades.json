@@ -1,0 +1,38 @@
+[
+  {
+    "trade_id": "TRD001",
+    "account_number": "1234567890",
+    "security_id": "AAPL123",
+    "trade_type": "BUY",
+    "quantity": 100,
+    "price": 150.50,
+    "trade_date": "2024-01-15",
+    "settlement_date": "2024-01-17",
+    "broker": "Goldman Sachs",
+    "counterparty": "Morgan Stanley"
+  },
+  {
+    "trade_id": "TRD002",
+    "account_number": "9876543210",
+    "security_id": "GOOGL456",
+    "trade_type": "SELL",
+    "quantity": 50,
+    "price": 2800.75,
+    "trade_date": "2024-01-15",
+    "settlement_date": "2024-01-17",
+    "broker": "JP Morgan",
+    "counterparty": "Citibank"
+  },
+  {
+    "trade_id": "TRD003",
+    "account_number": "5555555555",
+    "security_id": "MSFT789",
+    "trade_type": "BUY",
+    "quantity": 200,
+    "price": 380.25,
+    "trade_date": "2024-01-16",
+    "settlement_date": "2024-01-18",
+    "broker": "Bank of America",
+    "counterparty": "Wells Fargo"
+  }
+]

@@ -1,0 +1,136 @@
+{
+  "info": {
+    "name": "Trade Instructions API",
+    "description": "Collection for testing Trade Instructions Capture Service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Submit Single Trade",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trade_id\": \"TRD001\",\n  \"account_number\": \"1234567890\",\n  \"security_id\": \"AAPL123\",\n  \"trade_type\": \"BUY\",\n  \"quantity\": 100,\n  \"price\": 150.50,\n  \"trade_date\": \"2024-01-15\",\n  \"settlement_date\": \"2024-01-17\",\n  \"broker\": \"Goldman Sachs\",\n  \"counterparty\": \"Morgan Stanley\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/trades/submit",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades", "submit"]
+        }
+      }
+    },
+    {
+      "name": "Upload CSV File",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/sample-trades.csv"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/trades/upload",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades", "upload"]
+        }
+      }
+    },
+    {
+      "name": "Upload JSON File",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/path/to/sample-trades.json"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/trades/upload",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades", "upload"]
+        }
+      }
+    },
+    {
+      "name": "Get Trade by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/trades/TRD001",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades", "TRD001"]
+        }
+      }
+    },
+    {
+      "name": "List All Trades",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/trades",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades"]
+        }
+      }
+    },
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/trades/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades", "health"]
+        }
+      }
+    },
+    {
+      "name": "Actuator Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["actuator", "health"]
+        }
+      }
+    }
+  ]
+}
